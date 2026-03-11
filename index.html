@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURORA - Platform Pembelajaran Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Syne', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-hover:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold gradient-text">AURORA</h1>
+                </div>
+                <div class="hidden md:flex gap-8">
+                    <a href="#fitur" class="text-gray-600 hover:text-gray-900 transition">Fitur</a>
+                    <a href="#paket" class="text-gray-600 hover:text-gray-900 transition">Paket</a>
+                    <a href="#testimoni" class="text-gray-600 hover:text-gray-900 transition">Testimoni</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-gray-900 transition">Kontak</a>
+                </div>
+                <button class="gradient-bg text-white px-6 py-2 rounded-lg font-semibold gradient-hover transition">
+                    Masuk
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 to-purple-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fadeIn">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                        Belajar dengan Cara <span class="gradient-text">Baru</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Platform pembelajaran digital yang dirancang untuk membuat pendidikan lebih mudah, 
+                        lebih interaktif, dan lebih menyenangkan untuk semua orang.
+                    </p>
+                    <div class="flex gap-4 flex-wrap">
+                        <button class="gradient-bg text-white px-8 py-3 rounded-lg font-semibold gradient-hover transition transform hover:scale-105">
+                            Mulai Gratis
+                        </button>
+                        <button class="border-2 border-gray-900 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">
+                            Tonton Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="gradient-bg opacity-20 rounded-3xl w-full aspect-square animate-float"></div>
+                    <div class="absolute inset-0 flex items-center justify-center text-6xl">
+                        📚
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl font-bold gradient-text mb-2">50K+</div>
+                    <p class="text-gray-600">Pengguna Aktif</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold gradient-text mb-2">1000+</div>
+                    <p class="text-gray-600">Kursus Tersedia</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold gradient-text mb-2">95%</div>
+                    <p class="text-gray-600">Kepuasan Pengguna</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold gradient-text mb-2">24/7</div>
+                    <p class="text-gray-600">Akses Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fitur" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold mb-4">Fitur-Fitur Unggulan</h3>
+                <p class="text-xl text-gray-600">Semua yang Anda butuhkan untuk belajar dengan efektif</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h4 class="text-2xl font-bold mb-3">Pembelajaran Terstruktur</h4>
+                    <p class="text-gray-600">
+                        Kurikulum yang dirancang oleh para ahli industri untuk memastikan Anda belajar hal-hal yang relevan.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">👥</div>
+                    <h4 class="text-2xl font-bold mb-3">Komunitas Belajar</h4>
+                    <p class="text-gray-600">
+                        Terhubung dengan ribuan learner lainnya, berbagi pengalaman, dan belajar bersama dalam komunitas yang supportif.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h4 class="text-2xl font-bold mb-3">Progress Tracking</h4>
+                    <p class="text-gray-600">
+                        Monitor perkembangan belajar Anda dengan dashboard analytics yang komprehensif dan insights yang actionable.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🎓</div>
+                    <h4 class="text-2xl font-bold mb-3">Sertifikat Profesional</h4>
+                    <p class="text-gray-600">
+                        Dapatkan sertifikat yang diakui industri untuk meningkatkan kredibilitas profesional Anda.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🌐</div>
+                    <h4 class="text-2xl font-bold mb-3">Akses Di Mana Saja</h4>
+                    <p class="text-gray-600">
+                        Belajar kapan saja dan di mana saja dengan aplikasi mobile kami yang powerful dan offline-friendly.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h4 class="text-2xl font-bold mb-3">AI Personalization</h4>
+                    <p class="text-gray-600">
+                        Algoritma cerdas yang menyesuaikan konten pembelajaran dengan kecepatan dan gaya belajar Anda.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold mb-4">Cara Kerjanya</h3>
+                <p class="text-xl text-gray-600">Tiga langkah mudah untuk memulai perjalanan belajar Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-blue-500 to-purple-500 text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mx-auto mb-6">
+                        1
+                    </div>
+                    <h4 class="text-2xl font-bold text-center mb-3">Daftar Akun</h4>
+                    <p class="text-gray-600 text-center">
+                        Buat akun gratis Anda dalam 2 menit tanpa perlu kartu kredit.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-blue-500 to-purple-500 text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mx-auto mb-6">
+                        2
+                    </div>
+                    <h4 class="text-2xl font-bold text-center mb-3">Pilih Kursus</h4>
+                    <p class="text-gray-600 text-center">
+                        Jelajahi ribuan kursus dan pilih yang sesuai dengan tujuan Anda.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-blue-500 to-purple-500 text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mx-auto mb-6">
+                        3
+                    </div>
+                    <h4 class="text-2xl font-bold text-center mb-3">Mulai Belajar</h4>
+                    <p class="text-gray-600 text-center">
+                        Ikuti kursus dengan kecepatan Anda sendiri dan raih sertifikat.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="paket" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 to-purple-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold mb-4">Paket Berlangganan</h3>
+                <p class="text-xl text-gray-600">Pilih paket yang sesuai dengan kebutuhan Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Basic -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold mb-2">Basic</h4>
+                        <p class="text-gray-600 mb-6">Untuk pemula</p>
+                        <div class="text-4xl font-bold gradient-text mb-8">
+                            Gratis
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Akses ke kursus dasar
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Komunitas forum
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-gray-300 mr-3">✗</span>
+                                Sertifikat
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-gray-300 mr-3">✗</span>
+                                Support prioritas
+                            </li>
+                        </ul>
+                        <button class="w-full border-2 border-gray-900 text-gray-900 px-6 py-2 rounded-lg font-semibold hover:bg-gray-50 transition">
+                            Pilih Paket
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Premium -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-purple-500 transform scale-105">
+                    <div class="gradient-bg text-white p-4 text-center font-semibold">
+                        PALING POPULER
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold mb-2">Premium</h4>
+                        <p class="text-gray-600 mb-6">Untuk profesional</p>
+                        <div class="text-4xl font-bold gradient-text mb-2">
+                            Rp 199K
+                        </div>
+                        <p class="text-gray-600 mb-8">per bulan</p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Akses semua kursus
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Sertifikat profesional
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Support email 24/7
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Akses offline
+                            </li>
+                        </ul>
+                        <button class="gradient-bg text-white w-full px-6 py-2 rounded-lg font-semibold gradient-hover transition">
+                            Mulai Gratis 7 Hari
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold mb-2">Enterprise</h4>
+                        <p class="text-gray-600 mb-6">Untuk organisasi</p>
+                        <div class="text-4xl font-bold gradient-text mb-2">
+                            Custom
+                        </div>
+                        <p class="text-gray-600 mb-8">Hubungi tim kami</p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Solusi kustom
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Dedicated account manager
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                Training untuk tim
+                            </li>
+                            <li class="flex items-center text-gray-600">
+                                <span class="text-green-500 mr-3">✓</span>
+                                API access
+                            </li>
+                        </ul>
+                        <button class="w-full border-2 border-gray-900 text-gray-900 px-6 py-2 rounded-lg font-semibold hover:bg-gray-50 transition">
+                            Hubungi Kami
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimoni" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold mb-4">Testimoni Pengguna</h3>
+                <p class="text-xl text-gray-600">Dengarkan apa yang dikatakan pengguna kami</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "Aurora benar-benar mengubah cara saya belajar. Antarmukanya intuitif dan konten berkualitas tinggi. 
+                        Saya sudah lulus 10 kursus dalam 3 bulan!"
+                    </p>
+                    <div>
+                        <p class="font-bold">Andi Pratama</p>
+                        <p class="text-gray-600 text-sm">Jakarta, Indonesia</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "Sebagai seorang profesional sibuk, Aurora memungkinkan saya belajar dengan fleksibel. 
+                        Sertifikat yang saya dapatkan juga sangat dihargai oleh perusahaan saya."
+                    </p>
+                    <div>
+                        <p class="font-bold">Siti Nur Azizah</p>
+                        <p class="text-gray-600 text-sm">Surabaya, Indonesia</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "Komunitas di Aurora sangat supportif. Banyak mentor yang siap membantu ketika saya kesulitan. 
+                        Ini adalah investasi terbaik untuk karir saya!"
+                    </p>
+                    <div>
+                        <p class="font-bold">Budi Santoso</p>
+                        <p class="text-gray-600 text-sm">Bandung, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="kontak" class="py-20 px-4 sm:px-6 lg:px-8 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center text-white">
+            <h3 class="text-4xl font-bold mb-6">Siap untuk Memulai Perjalanan Belajar Anda?</h3>
+            <p class="text-xl mb-8 opacity-90">
+                Bergabunglah dengan ribuan pengguna yang telah mengubah hidup mereka melalui pembelajaran berkelanjutan.
+            </p>
+            <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100 transition transform hover:scale-105">
+                Daftar Gratis Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">AURORA</h4>
+                    <p class="text-gray-400">Platform pembelajaran digital untuk masa depan yang lebih cerah.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">Produk</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Fitur</a></li>
+                        <li><a href="#" class="hover:text-white transition">Kursus</a></li>
+                        <li><a href="#" class="hover:text-white transition">Harga</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">Perusahaan</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Tentang</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Karir</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">Legal</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privasi</a></li>
+                        <li><a href="#" class="hover:text-white transition">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 AURORA. Semua hak dilindungi. Belajar hari ini, ubah masa depan Anda besok.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
